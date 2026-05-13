@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript>
+    <div class="quiz-container">
+      <h2>JavaScript Required</h2>
+      <p>Please enable JavaScript in your browser to use this quiz.</p>
+    </div>
+  </noscript>
+
+<div class="quiz-container">
+  <div id="quiz-content">
+    <h2 id="round-name">Round 1</h2>
+    <h3 id="question">Question will appear here</h3>
+    <p id="question-number"></p>
+    <div class="options">
+      <button type="button" class="btn" data-index="0" id="opt0"></button>
+      <button type="button" class="btn" data-index="1" id="opt1"></button>
+      <button type="button" class="btn" data-index="2" id="opt2"></button>
+      <button type="button" class="btn" data-index="3" id="opt3"></button>
+    </div>
+
+    <p id="feedback"></p>
+    <button type="button" class="next-btn" id="next-btn">Next</button>
+
+    <p id="round-score"></p>
+    <h3 id="score"></h3>
+  </div>
+
+  <div id="summary" class="summary hidden"></div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
